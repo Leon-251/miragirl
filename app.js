@@ -180,7 +180,7 @@ function makePoster(){
   const write=(str,x,y,size,color="#32244a",family="sans-serif")=>{
     ctx.fillStyle=color;ctx.font=size+"px "+family;ctx.fillText(str,x,y);
   };
-  rect(0,0,1080,1440,"#f8f4fa");write("LumiGirl颜值测评",66,95,54);
+  rect(0,0,1080,1440,"#f8f4fa");write("MiraGirl颜值测评",66,95,54);
   rect(64,136,952,690,"#e7dced");const img=current.img;
   const scale=Math.min(952/img.width,690/img.height);
   const w=img.width*scale,h=img.height*scale;
